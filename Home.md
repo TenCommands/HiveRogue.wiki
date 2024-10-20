@@ -1,1 +1,1 @@
-Welcome to the HiveRougelike wiki!
+Welcome to the Hive Roguelike (or lite) wiki!
